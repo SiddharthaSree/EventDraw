@@ -6,6 +6,19 @@ EventDraw lets organizers create an event, manage participant tickets, and run a
 
 Built by [SiddharthaSree](https://github.com/SiddharthaSree). Licensed under the [MIT License](LICENSE).
 
+[![Portal checks](https://github.com/SiddharthaSree/EventDraw/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SiddharthaSree/EventDraw/actions/workflows/ci.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+[Use this repository as a template](https://github.com/SiddharthaSree/EventDraw/generate) · [Download the latest release](https://github.com/SiddharthaSree/EventDraw/releases/latest)
+
+## Preview
+
+Screenshots below use fictional sample participants and a locally run demo.
+
+![EventDraw home screen with an example celebration theme, event branding, and prize overview](docs/images/eventdraw-home.png)
+
+![Audience-facing live draw screen showing a revealed sample winner](docs/images/eventdraw-live-draw.png)
+
 ## Why I built this
 
 I originally built the application for a team celebration: we needed an engaging live draw, a way to verify participation, and a clear record of winners. After the event, I wanted to turn the idea into a reusable tool instead of leaving it tied to one festival or organization. EventDraw separates the draw experience from the original event, so other organizers can adapt it for their own celebrations.
