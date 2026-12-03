@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#350543">
+  <meta name="description" content="EventDraw: a customizable live lucky draw for celebrations.">
+  <title>EventDraw</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="EventDraw home"><img class="company-logo hidden" alt="Event logo"><span>EventDraw<span class="brand-sub">A celebration for everyone.</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#home" data-nav="home">Home</a>
+      <a href="#draw" data-nav="draw">Live draw <span class="live-dot"></span></a>
+      <a href="#employee" data-nav="employee" id="employee-access" data-employee-auth="login">Employee log in</a>
+      <a href="#employee" id="register-link" data-employee-auth="signup">Register</a>
+      <button id="signout" class="secondary hidden" type="button">Log out</button>
+    </nav>
+  </header>
+  <div class="event-bar">
+    <label for="event-picker">EVENT</label>
+    <select id="event-picker" aria-label="Choose event"></select>
+    <span id="event-status" class="badge"></span>
+    <span class="timezone"></span>
+    <span id="session-label" class="small hidden"></span>
+  </div>
+  <main id="app" tabindex="-1"><div class="empty-state"><span class="spinner"></span><h1>Getting the celebration ready...</h1></div></main>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+  <footer><span>Made for moments that bring us together.</span><span>Verified participation. Equal opportunity. One prize per person.</span><a href="#admin" data-nav="admin">Admin access</a></footer>
+</body>
+</html>
